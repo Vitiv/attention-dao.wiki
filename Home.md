@@ -1,1 +1,8 @@
-Welcome to the attention-dao wiki!
+Welcome to the Attention DAO wiki!
+
+
+
+
+
+Guides:
+- [Create Proposal and Voting](https://github.com/Vitiv/attention-dao/wiki/Guide:-Create-Proposal-an-Voting)
